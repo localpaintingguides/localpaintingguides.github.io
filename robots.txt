@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://localpaintingguides.github.io/sitemap.xml
